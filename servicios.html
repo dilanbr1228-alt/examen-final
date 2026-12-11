@@ -1,100 +1,99 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TecnoFix - Servicios</title>
-  <link rel="stylesheet" href="css/estilos.css">
-</head>
-<body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>servicios - tecnofix</title>
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <header>
+      <h1>tecnofix</h1>
+      <p>reparacion de computadores, portatiles, celulares y accesorios en popayan</p>
+    </header>
 
-  <!-- ===== HEADER ===== -->
-  <header>
-    <h1>🔧 TecnoFix</h1>
-    <p>Tu tecnología, siempre funcionando</p>
-  </header>
+    <nav aria-label="navegacion principal">
+      <ul>
+        <li><a href="index.html">inicio</a></li>
+        <li><a href="servicios.html" class="activo">servicios</a></li>
+        <li><a href="productos.html">productos</a></li>
+        <li><a href="nosotros.html">nosotros</a></li>
+        <li><a href="contacto.html">contacto</a></li>
+      </ul>
+    </nav>
 
-  <!-- ===== NAVBAR ===== -->
-  <nav>
-    <ul>
-      <li><a href="index.html">Inicio</a></li>
-      <li><a href="servicios.html" class="activo">Servicios</a></li>
-      <li><a href="productos.html">Productos</a></li>
-      <li><a href="nosotros.html">Nosotros</a></li>
-      <li><a href="contacto.html">Contacto</a></li>
-    </ul>
-  </nav>
+    <main>
+      <section aria-labelledby="titulo-servicios">
+        <h2 id="titulo-servicios">catalogo de servicios y precios</h2>
+        <p>
+          consulta nuestros tiempos estimados y tarifas de referencia para computadores, portatiles y
+          celulares.
+        </p>
 
-  <!-- ===== CONTENIDO PRINCIPAL ===== -->
-  <main>
+        <div class="tabla-envoltura">
+          <table>
+            <thead>
+              <tr>
+                <th>servicio</th>
+                <th>tipo de equipo</th>
+                <th>tiempo estimado</th>
+                <th>precio</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>mantenimiento preventivo y limpieza interna</td>
+                <td>portatil</td>
+                <td>2 horas</td>
+                <td>$60.000</td>
+              </tr>
+              <tr>
+                <td>instalacion de sistema operativo y programas base</td>
+                <td>computador y portatil</td>
+                <td>3 horas</td>
+                <td>$55.000</td>
+              </tr>
+              <tr>
+                <td>cambio de pantalla tactil o display</td>
+                <td>celular</td>
+                <td>1 dia habil</td>
+                <td>$140.000</td>
+              </tr>
+              <tr>
+                <td>reemplazo de bateria y revision de carga</td>
+                <td>celular</td>
+                <td>2 horas</td>
+                <td>$75.000</td>
+              </tr>
+              <tr>
+                <td>instalacion de unidad ssd y optimizacion</td>
+                <td>computador de escritorio</td>
+                <td>2 horas</td>
+                <td>$85.000</td>
+              </tr>
+              <tr>
+                <td>diagnostico general de hardware</td>
+                <td>computador, portatil y celular</td>
+                <td>1 dia habil</td>
+                <td>$30.000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
 
-    <section>
-      <h2>Nuestros servicios</h2>
-      <p>Estos son los servicios y precios de referencia. El valor final se confirma tras la revisión.</p>
+        <a href="contacto.html" class="boton boton-acento">solicitar un servicio</a>
+      </section>
 
-      <div class="contenedor-tabla">
-        <table>
-          <thead>
-            <tr>
-              <th>Servicio</th>
-              <th>Tipo de equipo</th>
-              <th>Tiempo estimado</th>
-              <th>Precio</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Formateo e instalación de programas</td>
-              <td>Computador / Portátil</td>
-              <td>1 día</td>
-              <td>$60.000</td>
-            </tr>
-            <tr>
-              <td>Limpieza y mantenimiento</td>
-              <td>Computador / Portátil</td>
-              <td>1 día</td>
-              <td>$50.000</td>
-            </tr>
-            <tr>
-              <td>Cambio de pantalla</td>
-              <td>Celular</td>
-              <td>2 horas</td>
-              <td>$150.000</td>
-            </tr>
-            <tr>
-              <td>Cambio de batería</td>
-              <td>Celular</td>
-              <td>1 hora</td>
-              <td>$70.000</td>
-            </tr>
-            <tr>
-              <td>Cambio de teclado</td>
-              <td>Portátil</td>
-              <td>2 días</td>
-              <td>$90.000</td>
-            </tr>
-            <tr>
-              <td>Cambio de puerto de carga</td>
-              <td>Celular</td>
-              <td>3 horas</td>
-              <td>$60.000</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
+      <aside>
+        <p>
+          los tiempos y precios pueden variar segun el modelo exacto o disponibilidad de repuestos.
+        </p>
+      </aside>
+    </main>
 
-      <p class="centrado">
-        <a class="boton boton-acento" href="contacto.html">Solicitar un servicio</a>
-      </p>
-    </section>
-
-  </main>
-
-  <!-- ===== FOOTER ===== -->
-  <footer>
-    <p>&copy; 2026 TecnoFix - Todos los derechos reservados.</p>
-    <p>Popayán, Cauca | WhatsApp: <a href="tel:+573001234567">300 123 4567</a> | <a href="mailto:contacto@tecnofix.com">contacto@tecnofix.com</a></p>
-  </footer>
-
-</body>
-</html>commit -m
+    <footer>
+      <p>tecnofix - todos los derechos reservados</p>
+      <address>popayan, cauca - atencion por whatsapp y en taller</address>
+    </footer>
+  </body>
+</html>
